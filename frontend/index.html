@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>BMO Overlay</title>
+</head>
+<body>
+  <div id="bmo-container">
+    <img id="bmo-face" src="" alt="BMO">
+    <div id="controls">
+      <button onclick="setState('idle')">Idle</button>
+      <button onclick="setState('listening')">Listening</button>
+      <button onclick="setState('thinking')">Thinking</button>
+      <button onclick="setState('speaking')">Speaking</button>
+      <button onclick="setState('error')">Error</button>
+      <button onclick="setState('capturing')">Capturing</button>
+      <button onclick="setState('warmup')">Warmup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
